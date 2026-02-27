@@ -1,0 +1,78 @@
+scenario: stable
+acceptors=3, proposers=3, learners=2, maxSteps=200, messageDropProbability=0.0
+threads set up
+Acceptor 1: message <learn> received from process 7
+Acceptor 2: message <learn> received from process 7
+Proposer 3: sending prepare for ballot 1000 (attempt 1)
+Acceptor 0: message <prepare> received from process 3
+Acceptor 0: ballot id 1000 accepted
+Proposer 4: sending prepare for ballot 1001 (attempt 1)
+Proposer 5: sending prepare for ballot 1002 (attempt 1)
+Acceptor 1: message <learn> received from process 6
+Acceptor 2: message <learn> received from process 6
+Acceptor 0: message <learn> received from process 7
+Proposer 3: message <acknowledge> received from process 0
+Acceptor 1: message <prepare> received from process 3
+Acceptor 1: ballot id 1000 accepted
+Acceptor 2: message <prepare> received from process 4
+Acceptor 2: ballot id 1001 accepted
+Proposer 4: message <acknowledge> received from process 2
+Proposer 3: message <acknowledge> received from process 1
+Proposer 3: received ballot majority for 1000, sending accept
+Acceptor 0: message <prepare> received from process 5
+Acceptor 0: ballot id 1002 accepted
+Acceptor 1: message <prepare> received from process 5
+Acceptor 1: ballot id 1002 accepted
+Acceptor 2: message <accept> received from process 3
+Acceptor 2: accept declined for ballot id 1000
+Proposer 5: message <acknowledge> received from process 1
+Acceptor 0: message <accept> received from process 3
+Acceptor 0: accept declined for ballot id 1000
+Proposer 5: message <acknowledge> received from process 0
+Proposer 5: received ballot majority for 1002, sending accept
+Acceptor 2: message <accept> received from process 5
+Acceptor 2: accepted proposal <1002:third>
+Acceptor 1: message <accept> received from process 5
+Acceptor 1: accepted proposal <1002:third>
+Acceptor 0: message <accept> received from process 5
+Acceptor 0: accepted proposal <1002:third>
+Learner 6: message <value> received from process 2
+Learner 6: learned 1002:third (1/2)
+Learner 7: message <value> received from process 0
+Learner 7: learned 1002:third (1/2)
+Acceptor 2: message <prepare> received from process 5
+Acceptor 2: ballot id 1002 declined
+Acceptor 1: message <prepare> received from process 4
+Acceptor 1: ballot id 1001 declined
+Acceptor 2: message <prepare> received from process 3
+Acceptor 2: ballot id 1000 declined
+Acceptor 0: message <learn> received from process 6
+Learner 6: message <value> received from process 0
+Learner 6: learned 1002:third (2/2)
+Learner 6: *** Consensus! value is <third> ***
+Acceptor 0: message <prepare> received from process 4
+Acceptor 0: ballot id 1001 declined
+Learner 7: message <value> received from process 2
+Learner 7: learned 1002:third (2/2)
+Learner 7: *** Consensus! value is <third> ***
+Acceptor 1: message <accept> received from process 3
+Acceptor 1: accept declined for ballot id 1000
+Proposer 4: sending prepare for ballot 2001 (attempt 2)
+Acceptor 2: message <prepare> received from process 4
+Acceptor 2: ballot id 2001 accepted
+Acceptor 0: message <prepare> received from process 4
+Acceptor 0: ballot id 2001 accepted
+Acceptor 1: message <prepare> received from process 4
+Acceptor 1: ballot id 2001 accepted
+Proposer 4: message <acknowledge> received from process 0
+Proposer 4: adopted previously accepted value <third>
+Proposer 4: message <acknowledge> received from process 1
+Proposer 4: received ballot majority for 2001, sending accept
+Acceptor 1: message <accept> received from process 4
+Acceptor 1: accepted proposal <2001:third>
+Acceptor 0: message <accept> received from process 4
+Acceptor 0: accepted proposal <2001:third>
+Acceptor 2: message <accept> received from process 4
+Acceptor 2: accepted proposal <2001:third>
+executed 200 steps, processes terminating
+done

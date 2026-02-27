@@ -1,0 +1,101 @@
+scenario: harsh
+acceptors=5, proposers=4, learners=3, maxSteps=220, messageDropProbability=0.45
+threads set up
+Proposer 5: sending prepare for ballot 1000 (attempt 1)
+Proposer 8: sending prepare for ballot 1003 (attempt 1)
+Acceptor 1: message <prepare> received from process 5
+Acceptor 1: ballot id 1000 accepted
+Acceptor 3: message <learn> received from process 11
+Proposer 7: sending prepare for ballot 1002 (attempt 1)
+Acceptor 4: message <prepare> received from process 7
+Acceptor 4: ballot id 1002 accepted
+Acceptor 0: message <learn> received from process 9
+Proposer 6: sending prepare for ballot 1001 (attempt 1)
+Acceptor 2: message <learn> received from process 11
+Acceptor 4: message <learn> received from process 10
+Acceptor 0: message <prepare> received from process 7
+Acceptor 0: ballot id 1002 accepted
+Acceptor 2: message <learn> received from process 10
+Acceptor 1: message <learn> received from process 10
+Acceptor 3: message <prepare> received from process 5
+Acceptor 3: ballot id 1000 accepted
+Acceptor 4: message <prepare> received from process 8
+Acceptor 4: ballot id 1003 accepted
+Proposer 5: message <acknowledge> received from process 3
+Acceptor 0: message <prepare> received from process 8
+Acceptor 0: ballot id 1003 accepted
+Acceptor 2: message <prepare> received from process 7
+Acceptor 2: ballot id 1002 accepted
+Proposer 8: message <acknowledge> received from process 0
+Acceptor 1: message <learn> received from process 9
+Acceptor 0: message <learn> received from process 10
+Acceptor 3: message <prepare> received from process 7
+Acceptor 3: ballot id 1002 accepted
+Acceptor 4: message <learn> received from process 11
+Proposer 7: message <acknowledge> received from process 2
+Acceptor 3: message <learn> received from process 9
+Proposer 7: message <acknowledge> received from process 3
+Acceptor 2: message <prepare> received from process 5
+Acceptor 2: ballot id 1000 declined
+Proposer 8: message <acknowledge> received from process 4
+Acceptor 2: message <prepare> received from process 8
+Acceptor 2: ballot id 1003 accepted
+Proposer 8: message <acknowledge> received from process 2
+Proposer 8: received ballot majority for 1003, sending accept
+Acceptor 0: message <accept> received from process 8
+Acceptor 0: accepted proposal <1003:fourth>
+Acceptor 1: message <accept> received from process 8
+Acceptor 1: accepted proposal <1003:fourth>
+Acceptor 2: message <accept> received from process 8
+Acceptor 2: accepted proposal <1003:fourth>
+Learner 10: message <value> received from process 0
+Learner 10: learned 1003:fourth (1/3)
+Learner 9: message <value> received from process 1
+Learner 9: learned 1003:fourth (1/3)
+Learner 10: message <value> received from process 2
+Learner 10: learned 1003:fourth (2/3)
+Acceptor 2: message <learn> received from process 9
+Learner 9: message <value> received from process 2
+Learner 9: learned 1003:fourth (2/3)
+Proposer 5: sending prepare for ballot 2000 (attempt 2)
+Acceptor 3: message <prepare> received from process 5
+Acceptor 3: ballot id 2000 accepted
+Acceptor 2: message <prepare> received from process 5
+Acceptor 2: ballot id 2000 accepted
+Proposer 6: sending prepare for ballot 2001 (attempt 2)
+Proposer 5: message <acknowledge> received from process 3
+Acceptor 2: message <prepare> received from process 6
+Acceptor 2: ballot id 2001 accepted
+Acceptor 0: message <prepare> received from process 6
+Acceptor 0: ballot id 2001 accepted
+Acceptor 3: message <prepare> received from process 6
+Acceptor 3: ballot id 2001 accepted
+Acceptor 1: message <prepare> received from process 5
+Acceptor 1: ballot id 2000 accepted
+Proposer 6: message <acknowledge> received from process 3
+Proposer 5: message <acknowledge> received from process 1
+Proposer 5: adopted previously accepted value <fourth>
+Acceptor 1: message <prepare> received from process 6
+Acceptor 1: ballot id 2001 accepted
+Proposer 6: message <acknowledge> received from process 1
+Proposer 6: adopted previously accepted value <fourth>
+Proposer 7: sending prepare for ballot 2002 (attempt 2)
+Acceptor 3: message <prepare> received from process 7
+Acceptor 3: ballot id 2002 accepted
+Acceptor 0: message <prepare> received from process 7
+Acceptor 0: ballot id 2002 accepted
+Acceptor 1: message <prepare> received from process 7
+Acceptor 1: ballot id 2002 accepted
+Acceptor 4: message <learn> received from process 11
+Acceptor 2: message <prepare> received from process 7
+Acceptor 2: ballot id 2002 accepted
+Proposer 7: message <acknowledge> received from process 1
+Proposer 7: adopted previously accepted value <fourth>
+Acceptor 1: message <learn> received from process 11
+Proposer 7: message <acknowledge> received from process 0
+executed 220 steps, processes terminating
+executed 221 steps, processes terminating
+executed 222 steps, processes terminating
+Acceptor 1: message <learn> received from process 10
+Acceptor 4: message <learn> received from process 10
+done

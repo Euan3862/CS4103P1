@@ -1,0 +1,362 @@
+scenario: highcontention
+acceptors=10, proposers=5, learners=2, maxSteps=1000, messageDropProbability=0.0
+threads set up
+Proposer 14: sending prepare for ballot 1004 (attempt 1)
+Proposer 10: sending prepare for ballot 1000 (attempt 1)
+Proposer 12: sending prepare for ballot 1002 (attempt 1)
+Proposer 13: sending prepare for ballot 1003 (attempt 1)
+Proposer 11: sending prepare for ballot 1001 (attempt 1)
+Acceptor 6: message <learn> received from process 15
+Acceptor 7: message <learn> received from process 15
+Acceptor 9: message <learn> received from process 15
+Acceptor 0: message <learn> received from process 15
+Acceptor 4: message <learn> received from process 15
+Acceptor 1: message <learn> received from process 15
+Acceptor 5: message <learn> received from process 16
+Acceptor 2: message <learn> received from process 15
+Acceptor 3: message <learn> received from process 16
+Acceptor 8: message <learn> received from process 16
+Acceptor 9: message <prepare> received from process 12
+Acceptor 6: message <prepare> received from process 11
+Acceptor 3: message <prepare> received from process 10
+Acceptor 8: message <learn> received from process 15
+Acceptor 5: message <prepare> received from process 13
+Acceptor 1: message <prepare> received from process 13
+Acceptor 4: message <prepare> received from process 14
+Acceptor 7: message <prepare> received from process 14
+Acceptor 0: message <prepare> received from process 13
+Acceptor 2: message <prepare> received from process 12
+Acceptor 7: ballot id 1004 accepted
+Acceptor 5: ballot id 1003 accepted
+Acceptor 4: ballot id 1004 accepted
+Acceptor 3: ballot id 1000 accepted
+Acceptor 6: ballot id 1001 accepted
+Acceptor 9: ballot id 1002 accepted
+Acceptor 2: ballot id 1002 accepted
+Acceptor 0: ballot id 1003 accepted
+Acceptor 1: ballot id 1003 accepted
+Proposer 14: message <acknowledge> received from process 7
+Proposer 10: message <acknowledge> received from process 3
+Acceptor 8: message <prepare> received from process 14
+Acceptor 8: ballot id 1004 accepted
+Acceptor 4: message <prepare> received from process 12
+Acceptor 6: message <prepare> received from process 13
+Acceptor 6: ballot id 1003 accepted
+Acceptor 0: message <prepare> received from process 14
+Acceptor 0: ballot id 1004 accepted
+Acceptor 4: ballot id 1002 declined
+Acceptor 7: message <prepare> received from process 12
+Acceptor 7: ballot id 1002 declined
+Proposer 13: message <acknowledge> received from process 5
+Acceptor 3: message <prepare> received from process 11
+Acceptor 3: ballot id 1001 accepted
+Acceptor 9: message <prepare> received from process 13
+Acceptor 9: ballot id 1003 accepted
+Acceptor 5: message <prepare> received from process 12
+Acceptor 5: ballot id 1002 declined
+Proposer 14: message <acknowledge> received from process 8
+Acceptor 2: message <prepare> received from process 11
+Acceptor 2: ballot id 1001 declined
+Acceptor 1: message <prepare> received from process 10
+Acceptor 1: ballot id 1000 declined
+Proposer 12: message <acknowledge> received from process 9
+Proposer 11: message <acknowledge> received from process 6
+Acceptor 0: message <learn> received from process 16
+Acceptor 8: message <prepare> received from process 10
+Acceptor 8: ballot id 1000 declined
+Acceptor 9: message <learn> received from process 16
+Proposer 13: message <acknowledge> received from process 9
+Acceptor 3: message <prepare> received from process 13
+Acceptor 3: ballot id 1003 accepted
+Acceptor 6: message <prepare> received from process 14
+Acceptor 6: ballot id 1004 accepted
+Acceptor 4: message <prepare> received from process 11
+Acceptor 7: message <prepare> received from process 11
+Acceptor 7: ballot id 1001 declined
+Acceptor 4: ballot id 1001 declined
+Acceptor 1: message <prepare> received from process 12
+Acceptor 1: ballot id 1002 declined
+Acceptor 5: message <prepare> received from process 10
+Acceptor 5: ballot id 1000 declined
+Proposer 14: message <acknowledge> received from process 0
+Acceptor 2: message <prepare> received from process 14
+Acceptor 2: ballot id 1004 accepted
+Proposer 11: message <acknowledge> received from process 3
+Acceptor 0: message <prepare> received from process 12
+Acceptor 0: ballot id 1002 declined
+Proposer 12: message <acknowledge> received from process 2
+Acceptor 8: message <prepare> received from process 11
+Acceptor 9: message <prepare> received from process 11
+Acceptor 9: ballot id 1001 declined
+Acceptor 7: message <prepare> received from process 10
+Acceptor 8: ballot id 1001 declined
+Acceptor 7: ballot id 1000 declined
+Acceptor 6: message <learn> received from process 16
+Acceptor 3: message <prepare> received from process 14
+Acceptor 3: ballot id 1004 accepted
+Acceptor 4: message <prepare> received from process 13
+Acceptor 4: ballot id 1003 declined
+Acceptor 1: message <learn> received from process 16
+Proposer 13: message <acknowledge> received from process 3
+Proposer 14: message <acknowledge> received from process 3
+Acceptor 5: message <learn> received from process 15
+Acceptor 2: message <prepare> received from process 13
+Acceptor 2: ballot id 1003 declined
+Acceptor 8: message <prepare> received from process 12
+Acceptor 8: ballot id 1002 declined
+Acceptor 4: message <learn> received from process 16
+Acceptor 0: message <prepare> received from process 10
+Proposer 13: message <acknowledge> received from process 6
+Acceptor 3: message <prepare> received from process 12
+Acceptor 3: ballot id 1002 declined
+Acceptor 0: ballot id 1000 declined
+Acceptor 9: message <prepare> received from process 14
+Acceptor 9: ballot id 1004 accepted
+Acceptor 6: message <prepare> received from process 10
+Acceptor 6: ballot id 1000 declined
+Acceptor 7: message <prepare> received from process 13
+Acceptor 7: ballot id 1003 declined
+Acceptor 1: message <prepare> received from process 14
+Acceptor 1: ballot id 1004 accepted
+Proposer 14: message <acknowledge> received from process 2
+Acceptor 5: message <prepare> received from process 14
+Acceptor 5: ballot id 1004 accepted
+Acceptor 4: message <prepare> received from process 10
+Acceptor 4: ballot id 1000 declined
+Acceptor 2: message <prepare> received from process 10
+Acceptor 2: ballot id 1000 declined
+Proposer 13: message <acknowledge> received from process 1
+Acceptor 9: message <prepare> received from process 10
+Acceptor 6: message <prepare> received from process 12
+Acceptor 8: message <prepare> received from process 13
+Acceptor 8: ballot id 1003 declined
+Acceptor 9: ballot id 1000 declined
+Acceptor 3: message <learn> received from process 15
+Acceptor 6: ballot id 1002 declined
+Proposer 14: message <acknowledge> received from process 4
+Proposer 14: received ballot majority for 1004, sending accept
+Acceptor 0: message <prepare> received from process 11
+Acceptor 7: message <accept> received from process 14
+Acceptor 0: ballot id 1001 declined
+Acceptor 5: message <accept> received from process 14
+Acceptor 1: message <accept> received from process 14
+Acceptor 7: accepted proposal <1004:fifth_proposal_5>
+Acceptor 1: accepted proposal <1004:fifth_proposal_5>
+Acceptor 5: accepted proposal <1004:fifth_proposal_5>
+Acceptor 6: message <accept> received from process 14
+Acceptor 6: accepted proposal <1004:fifth_proposal_5>
+Learner 16: message <value> received from process 1
+Acceptor 4: message <accept> received from process 14
+Acceptor 2: message <accept> received from process 14
+Acceptor 2: accepted proposal <1004:fifth_proposal_5>
+Acceptor 9: message <accept> received from process 14
+Acceptor 9: accepted proposal <1004:fifth_proposal_5>
+Acceptor 8: message <accept> received from process 14
+Acceptor 8: accepted proposal <1004:fifth_proposal_5>
+Acceptor 4: accepted proposal <1004:fifth_proposal_5>
+Learner 15: message <value> received from process 9
+Proposer 13: message <acknowledge> received from process 0
+Proposer 13: received ballot majority for 1003, sending accept
+Acceptor 3: message <accept> received from process 13
+Acceptor 3: accept declined for ballot id 1003
+Acceptor 7: message <accept> received from process 13
+Acceptor 6: message <accept> received from process 13
+Acceptor 1: message <accept> received from process 13
+Acceptor 6: accept declined for ballot id 1003
+Acceptor 0: message <accept> received from process 13
+Acceptor 7: accept declined for ballot id 1003
+Acceptor 0: accept declined for ballot id 1003
+Acceptor 1: accept declined for ballot id 1003
+Learner 15: learned 1004:fifth_proposal_5 (1/6)
+Learner 16: learned 1004:fifth_proposal_5 (1/6)
+Acceptor 8: message <accept> received from process 13
+Acceptor 9: message <accept> received from process 13
+Acceptor 9: accept declined for ballot id 1003
+Acceptor 8: accept declined for ballot id 1003
+Acceptor 5: message <accept> received from process 13
+Acceptor 5: accept declined for ballot id 1003
+Acceptor 2: message <accept> received from process 13
+Acceptor 0: message <accept> received from process 14
+Acceptor 2: accept declined for ballot id 1003
+Acceptor 4: message <accept> received from process 13
+Acceptor 4: accept declined for ballot id 1003
+Acceptor 0: accepted proposal <1004:fifth_proposal_5>
+Acceptor 3: message <accept> received from process 14
+Acceptor 3: accepted proposal <1004:fifth_proposal_5>
+Learner 15: message <value> received from process 6
+Learner 16: message <value> received from process 8
+Acceptor 1: message <prepare> received from process 11
+Acceptor 1: ballot id 1001 declined
+Learner 15: learned 1004:fifth_proposal_5 (2/6)
+Learner 16: learned 1004:fifth_proposal_5 (2/6)
+Acceptor 7: message <learn> received from process 16
+Acceptor 2: message <learn> received from process 16
+Acceptor 5: message <prepare> received from process 11
+Acceptor 5: ballot id 1001 declined
+Learner 15: message <value> received from process 3
+Learner 15: learned 1004:fifth_proposal_5 (3/6)
+Learner 16: message <value> received from process 3
+Learner 16: learned 1004:fifth_proposal_5 (3/6)
+Learner 15: message <value> received from process 2
+Learner 15: learned 1004:fifth_proposal_5 (4/6)
+Learner 16: message <value> received from process 7
+Learner 16: learned 1004:fifth_proposal_5 (4/6)
+Learner 15: message <value> received from process 4
+Learner 15: learned 1004:fifth_proposal_5 (5/6)
+Learner 16: message <value> received from process 6
+Learner 16: learned 1004:fifth_proposal_5 (5/6)
+Proposer 10: sending prepare for ballot 2000 (attempt 2)
+Acceptor 1: message <prepare> received from process 10
+Acceptor 3: message <prepare> received from process 10
+Acceptor 3: ballot id 2000 accepted
+Acceptor 9: message <prepare> received from process 10
+Acceptor 9: ballot id 2000 accepted
+Acceptor 1: ballot id 2000 accepted
+Acceptor 7: message <prepare> received from process 10
+Acceptor 7: ballot id 2000 accepted
+Acceptor 2: message <prepare> received from process 10
+Acceptor 2: ballot id 2000 accepted
+Acceptor 5: message <prepare> received from process 10
+Acceptor 5: ballot id 2000 accepted
+Learner 15: message <value> received from process 1
+Learner 15: learned 1004:fifth_proposal_5 (6/6)
+Learner 15: *** Consensus! value is <fifth_proposal_5> ***
+Acceptor 0: message <prepare> received from process 10
+Acceptor 0: ballot id 2000 accepted
+Acceptor 4: message <prepare> received from process 10
+Acceptor 4: ballot id 2000 accepted
+Proposer 11: sending prepare for ballot 2001 (attempt 2)
+Learner 16: message <value> received from process 2
+Learner 16: learned 1004:fifth_proposal_5 (6/6)
+Learner 16: *** Consensus! value is <fifth_proposal_5> ***
+Proposer 10: message <acknowledge> received from process 2
+Proposer 12: sending prepare for ballot 2002 (attempt 2)
+Acceptor 7: message <prepare> received from process 11
+Acceptor 7: ballot id 2001 accepted
+Proposer 10: adopted previously accepted value <fifth_proposal_5>
+Acceptor 8: message <prepare> received from process 11
+Acceptor 8: ballot id 2001 accepted
+Acceptor 6: message <prepare> received from process 11
+Acceptor 6: ballot id 2001 accepted
+Acceptor 9: message <prepare> received from process 11
+Acceptor 9: ballot id 2001 accepted
+Acceptor 3: message <prepare> received from process 12
+Acceptor 3: ballot id 2002 accepted
+Acceptor 1: message <prepare> received from process 12
+Acceptor 1: ballot id 2002 accepted
+Proposer 11: message <acknowledge> received from process 8
+Proposer 11: adopted previously accepted value <fifth_proposal_5>
+Acceptor 5: message <prepare> received from process 12
+Acceptor 5: ballot id 2002 accepted
+Acceptor 2: message <prepare> received from process 12
+Acceptor 2: ballot id 2002 accepted
+Acceptor 0: message <prepare> received from process 11
+Acceptor 0: ballot id 2001 accepted
+Acceptor 4: message <prepare> received from process 11
+Acceptor 4: ballot id 2001 accepted
+Acceptor 6: message <prepare> received from process 10
+Acceptor 6: ballot id 2000 declined
+Proposer 12: message <acknowledge> received from process 1
+Proposer 12: adopted previously accepted value <fifth_proposal_5>
+Acceptor 1: message <prepare> received from process 11
+Acceptor 1: ballot id 2001 declined
+Acceptor 3: message <prepare> received from process 11
+Acceptor 3: ballot id 2001 declined
+Acceptor 8: message <prepare> received from process 10
+Acceptor 8: ballot id 2000 declined
+Acceptor 7: message <prepare> received from process 12
+Acceptor 7: ballot id 2002 accepted
+Proposer 10: message <acknowledge> received from process 3
+Acceptor 9: message <prepare> received from process 12
+Proposer 11: message <acknowledge> received from process 7
+Acceptor 9: ballot id 2002 accepted
+Acceptor 0: message <prepare> received from process 12
+Acceptor 0: ballot id 2002 accepted
+Acceptor 5: message <prepare> received from process 11
+Acceptor 5: ballot id 2001 declined
+Acceptor 6: message <prepare> received from process 12
+Acceptor 6: ballot id 2002 accepted
+Proposer 12: message <acknowledge> received from process 7
+Acceptor 4: message <prepare> received from process 12
+Acceptor 4: ballot id 2002 accepted
+Acceptor 2: message <prepare> received from process 11
+Acceptor 2: ballot id 2001 declined
+Acceptor 8: message <prepare> received from process 12
+Acceptor 8: ballot id 2002 accepted
+Proposer 12: message <acknowledge> received from process 6
+Proposer 10: message <acknowledge> received from process 1
+Proposer 11: message <acknowledge> received from process 4
+Proposer 10: message <acknowledge> received from process 5
+Proposer 12: message <acknowledge> received from process 8
+Proposer 10: message <acknowledge> received from process 4
+Proposer 11: message <acknowledge> received from process 6
+Proposer 12: message <acknowledge> received from process 5
+Proposer 11: message <acknowledge> received from process 0
+Proposer 10: message <acknowledge> received from process 0
+Proposer 10: received ballot majority for 2000, sending accept
+Acceptor 0: message <accept> received from process 10
+Acceptor 0: accept declined for ballot id 2000
+Acceptor 1: message <accept> received from process 10
+Acceptor 1: accept declined for ballot id 2000
+Acceptor 7: message <accept> received from process 10
+Acceptor 7: accept declined for ballot id 2000
+Acceptor 5: message <accept> received from process 10
+Proposer 11: message <acknowledge> received from process 9
+Proposer 12: message <acknowledge> received from process 9
+Proposer 12: received ballot majority for 2002, sending accept
+Acceptor 5: accept declined for ballot id 2000
+Acceptor 3: message <accept> received from process 10
+Acceptor 3: accept declined for ballot id 2000
+Proposer 11: received ballot majority for 2001, sending accept
+Acceptor 8: message <accept> received from process 12
+Acceptor 8: accepted proposal <2002:fifth_proposal_5>
+Acceptor 2: message <accept> received from process 10
+Acceptor 2: accept declined for ballot id 2000
+Acceptor 6: message <accept> received from process 12
+Acceptor 6: accepted proposal <2002:fifth_proposal_5>
+Acceptor 4: message <accept> received from process 10
+Acceptor 4: accept declined for ballot id 2000
+Acceptor 0: message <accept> received from process 12
+Acceptor 0: accepted proposal <2002:fifth_proposal_5>
+Acceptor 9: message <accept> received from process 12
+Acceptor 9: accepted proposal <2002:fifth_proposal_5>
+Acceptor 7: message <accept> received from process 11
+Acceptor 7: accept declined for ballot id 2001
+Acceptor 1: message <accept> received from process 11
+Acceptor 1: accept declined for ballot id 2001
+Acceptor 2: message <accept> received from process 12
+Acceptor 6: message <accept> received from process 11
+Acceptor 6: accept declined for ballot id 2001
+Acceptor 5: message <accept> received from process 12
+Acceptor 3: message <accept> received from process 12
+Acceptor 3: accepted proposal <2002:fifth_proposal_5>
+Acceptor 8: message <accept> received from process 10
+Acceptor 8: accept declined for ballot id 2000
+Acceptor 4: message <accept> received from process 11
+Acceptor 4: accept declined for ballot id 2001
+Acceptor 5: accepted proposal <2002:fifth_proposal_5>
+Acceptor 2: accepted proposal <2002:fifth_proposal_5>
+Acceptor 7: message <accept> received from process 12
+Acceptor 7: accepted proposal <2002:fifth_proposal_5>
+Acceptor 1: message <accept> received from process 12
+Acceptor 1: accepted proposal <2002:fifth_proposal_5>
+Acceptor 9: message <accept> received from process 11
+Acceptor 9: accept declined for ballot id 2001
+Acceptor 0: message <accept> received from process 11
+Acceptor 0: accept declined for ballot id 2001
+Acceptor 4: message <accept> received from process 12
+Acceptor 6: message <accept> received from process 10
+Acceptor 6: accept declined for ballot id 2000
+Acceptor 5: message <accept> received from process 11
+Acceptor 5: accept declined for ballot id 2001
+Acceptor 2: message <accept> received from process 11
+Acceptor 2: accept declined for ballot id 2001
+Acceptor 8: message <accept> received from process 11
+Acceptor 8: accept declined for ballot id 2001
+Acceptor 4: accepted proposal <2002:fifth_proposal_5>
+Acceptor 3: message <accept> received from process 11
+Acceptor 3: accept declined for ballot id 2001
+Acceptor 9: message <accept> received from process 10
+Acceptor 9: accept declined for ballot id 2000
+executed 1000 steps, processes terminating
+done
